@@ -1,0 +1,3 @@
+# アプリ本体は配布物そのものなので、改行コードを変換せずにそのまま保存する
+TaskBarLauncher/** -text
+*.png binary
