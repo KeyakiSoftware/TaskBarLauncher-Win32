@@ -7,7 +7,7 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {},
     ".NETCoreApp,Version=v10.0/win-x64": {
-      "TaskBarLauncher/1.0.0": {
+      "TaskBarLauncher/1.0.1": {
         "dependencies": {
           "TaskBarLauncher.Core": "1.0.0",
           "runtimepack.Microsoft.NETCore.App.Runtime.win-x64": "10.0.15",
@@ -989,7 +989,7 @@
     }
   },
   "libraries": {
-    "TaskBarLauncher/1.0.0": {
+    "TaskBarLauncher/1.0.1": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

@@ -3,7 +3,7 @@
 TaskBarLauncher は、タスクバーに固定したアイコンから、よく使うアプリをすぐに開ける無料のランチャーです。
 アイコンを押すと、スマホのフォルダーのような小ウィンドウがタスクバーの上にふわっと開きます。アプリを選ぶと起動し、小ウィンドウは自動で閉じます。
 
-開発: Keyaki Software　／　バージョン: 1.0.0　／　対応 OS: Windows 10 / 11
+開発: Keyaki Software　／　バージョン: 1.0.1　／　対応 OS: Windows 10 / 11
 
 [English](#english)
 
@@ -22,7 +22,7 @@ TaskBarLauncher は、タスクバーに固定したアイコンから、よく�
 
 ### 更新
 
-自動では更新されません。小ウィンドウの空いている所を右クリック →「TaskBarLauncher を終了」で終了してから、新しいバージョンを同じ手順でダウンロードし、`TaskBarLauncher` フォルダーを同じ場所で入れ替えてください。登録したアプリは別の場所に保存されているので、そのまま引き継がれます。
+自動では更新されません。小ウィンドウの空いている所を右クリック →「TaskBarLauncher を終了」で終了してから、新しいバージョンを同じ手順でダウンロードし、`TaskBarLauncher` フォルダーを同じ場所に上書きしてください。登録したアプリは別の場所に保存されているので、そのまま引き継がれます。
 
 ### アンインストール
 
@@ -35,10 +35,14 @@ TaskBarLauncher は、タスクバーに固定したアイコンから、よく�
 
 | したいこと | 操作 |
 |---|---|
-| 開く・閉じる | タスクバーのアイコンを押す。閉じるのは、外側のクリックや Esc でもできます |
-| アプリを登録する | 「＋」でファイルを選ぶ。または、鉛筆ボタンを押してから、デスクトップなどのアイコンをドラッグする |
+| 開く・閉じる | タスクバーのアイコンを押す。閉じるのは「×」、外側のクリック、Esc でもできます |
+| アプリを登録する | 「＋」でファイルを選ぶ。または、鉛筆ボタンを押してから、デスクトップなどのファイルやフォルダーをドラッグする。つかんだままタスクバーのアイコンの上で少し待つと、小ウィンドウが開きます |
+| 探す | 開いてそのまま名前を打つと、打つたびに絞り込みます。Enter で先頭のものを開き、Esc で検索をやめます |
+| 拡張子で絞り込む | 検索欄の横のじょうごのボタンで種類を選ぶ（2 種類以上登録すると出ます）。検索欄に「.pdf」のように打っても絞り込めます |
 | 並べ替える | アイコンをつかんで動かす |
 | 登録を外す | 鉛筆ボタンを押して「×」。または右クリック →「登録を外す」（アプリ自体は消えません） |
+| まとめて外す | 鉛筆ボタン → ごみ箱のボタン。検索や絞り込みの途中なら、見えているものだけを外します。確認が出て、外したあとも小ウィンドウを閉じるまでは「元に戻す」で戻せます |
+| 見た目と並び順を変える | 歯車のボタン（設定）で、テーマ、アイコンの大きさ、並び順（手動・名前順・よく使う順）を選べます |
 | 名前を変える | 右クリック →「名前を変更」 |
 | 終了する | 小ウィンドウの空いている所を右クリック →「TaskBarLauncher を終了」 |
 
@@ -46,7 +50,9 @@ TaskBarLauncher は、タスクバーに固定したアイコンから、よく�
 |---|---|
 | ![アプリやショートカットを小ウィンドウにドラッグして登録](docs/images/ja-add.png) | ![ドラッグで並べ替え、「×」で登録を外す](docs/images/ja-edit.png) |
 
-- 登録できるのは、アプリ（`.exe`）とショートカット（`.lnk`、`.url`）です。ゲームのショートカットも登録できます。
+- 起動している間は、タスクバーにいつもアイコンが出ています。「固定する」を押しておくと、パソコンを再起動したあとも残ります。
+- 編集中と、まだ何も登録していないときは、外側をクリックしても閉じません（デスクトップなどからドラッグできるようにするためです）。「×」で閉じてください。
+- 登録できるのは、アプリ、ショートカット、文書や画像などのファイル、フォルダーです。フォルダーはドラッグで登録します。ゲームのショートカットも登録できます。
 - ショートカットは写しを保存するので、元のショートカットを消しても使えます。
 - 配色は Windows のライトモード・ダークモードに合わせて切り替わります。表示は日本語と英語に対応しています。
 
@@ -64,7 +70,7 @@ TaskBarLauncher は、タスクバーに固定したアイコンから、よく�
 
 [Issues](https://github.com/KeyakiSoftware/TaskBarLauncher-Win32/issues) からお寄せください。
 
-開発を応援していただける場合は、[Ko-fi](https://ko-fi.com/keyaki_software) からご支援いただけます（小ウィンドウの空いている所を右クリック →「開発を支援（Ko-fi）」からも開けます）。
+開発を応援していただける場合は、[Ko-fi](https://ko-fi.com/keyaki_software) からご支援いただけます（小ウィンドウの歯車のボタン →「開発を支援（Ko-fi）」からも開けます）。
 
 ## 利用条件
 
@@ -92,14 +98,19 @@ TaskBarLauncher is a free launcher for Windows that lives on your taskbar. Click
 
 If Windows shows "Windows protected your PC", click "More info" and then "Run anyway". If pinning from the app does not work (on Windows 10 or an older build of Windows 11), right-click `TaskBarLauncher.exe` and choose "Pin to taskbar".
 
-To update, right-click an empty part of the window, choose "Quit TaskBarLauncher", and replace the folder in the same place. Your apps are kept in `%LOCALAPPDATA%\Keyaki Software\TaskBarLauncher`. To uninstall, unpin and quit the app, then delete the folder, the data folder, and `TaskBarLauncher` in `%APPDATA%\Microsoft\Windows\Start Menu\Programs` if it is there.
+To update, right-click an empty part of the window, choose "Quit TaskBarLauncher", and copy the new folder over the old one. Your apps are kept in `%LOCALAPPDATA%\Keyaki Software\TaskBarLauncher`. To uninstall, unpin and quit the app, then delete the folder, the data folder, and `TaskBarLauncher` in `%APPDATA%\Microsoft\Windows\Start Menu\Programs` if it is there.
 
 ### How to use
 
-- **Add apps**: click "+" and choose files, or press the pencil button and drag icons onto the window. Apps (`.exe`) and shortcuts (`.lnk`, `.url`) are supported.
+- **Add apps**: click "+" and choose files, or press the pencil button and drag icons onto the window. You can add apps, shortcuts, documents and other files, and drag folders onto the window.
+- **Search**: just start typing after the window opens. Press Enter to open the first match, or Esc to clear.
+- **Filter by file type**: click the funnel button next to the search box, or type an extension such as ".pdf".
 - **Reorder**: drag an icon.
 - **Remove**: press the pencil button and click "×". The app itself is not deleted.
+- **Remove all**: press the pencil button, then the trash button. While you are searching or filtering, only the items shown are removed. You can undo until the window closes.
+- **Settings**: press the gear button to change the theme, icon size and sort order (manual, by name, most used).
 - **Rename**: right-click an icon.
+- **Close**: click outside, press Esc or click the "×" at the top right. While you are editing, or before you add anything, clicking outside does not close the window, so that you can drag icons onto it.
 
 | Drag to add | Reorder and remove |
 |---|---|
