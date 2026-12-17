@@ -9,7 +9,17 @@ TaskBarLauncher は、タスクバーに固定したアイコンから、よく�
 
 ![TaskBarLauncher：タスクバーのアイコンを押すと、登録したアプリが小ウィンドウに並んで開く](docs/images/ja-launch.png)
 
-## 入手方法（インストール不要）
+## 入手方法
+
+### Microsoft Store 版（おすすめ）
+
+<a href="https://apps.microsoft.com/detail/9MSRL857B7BF?hl=ja-jp&gl=JP&ocid=pdpshare"><img src="https://get.microsoft.com/images/ja%20dark.svg" alt="Microsoft Store から入手" width="200"></a>
+
+インストールや更新はストアが行います。新しいバージョンも自動で届きます。
+
+### このリポジトリの版（インストール不要）
+
+ストアを使えない環境向けの版です。インストールせずに使えます。
 
 1. [ここから ZIP をダウンロード](https://github.com/KeyakiSoftware/TaskBarLauncher-Win32/archive/refs/heads/main.zip)します（このページ右上の「Code」→「Download ZIP」と同じものです）。
 2. ZIP を右クリック →「プロパティ」→ 下の「許可する」にチェックを入れて「OK」を押します（起動時の警告を減らせます）。
@@ -20,11 +30,11 @@ TaskBarLauncher は、タスクバーに固定したアイコンから、よく�
 - 初めて起動したときに「Windows によって PC が保護されました」と表示された場合は、「詳細情報」→「実行」を押してください。
 - 「固定する」で固定できない場合（Windows 10 や、更新していない Windows 11 など）は、`TaskBarLauncher.exe` を右クリックして「タスクバーにピン留めする」を選んでください。見当たらないときは「その他のオプションを確認」の中にあります。
 
-### 更新
+#### 更新
 
 自動では更新されません。小ウィンドウの空いている所を右クリック →「TaskBarLauncher を終了」で終了してから、新しいバージョンを同じ手順でダウンロードし、`TaskBarLauncher` フォルダーを同じ場所に上書きしてください。登録したアプリは別の場所に保存されているので、そのまま引き継がれます。
 
-### アンインストール
+#### アンインストール
 
 1. タスクバーのアイコンを右クリックして、ピン留めを外します。
 2. 小ウィンドウの空いている所を右クリック →「TaskBarLauncher を終了」で終了し、`TaskBarLauncher` フォルダーを削除します。
@@ -89,7 +99,13 @@ TaskBarLauncher is a free launcher for Windows that lives on your taskbar. Click
 
 ![TaskBarLauncher: click the taskbar icon and your apps pop up](docs/images/en-launch.png)
 
-### Download (no installation required)
+### Get TaskBarLauncher
+
+**Microsoft Store (recommended)** — installs and updates automatically:
+
+<a href="https://apps.microsoft.com/detail/9MSRL857B7BF"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
+
+**Portable version (this repository)** — no installation required:
 
 1. [Download the ZIP](https://github.com/KeyakiSoftware/TaskBarLauncher-Win32/archive/refs/heads/main.zip).
 2. Right-click the ZIP, choose Properties, check "Unblock" and click OK.
@@ -98,7 +114,7 @@ TaskBarLauncher is a free launcher for Windows that lives on your taskbar. Click
 
 If Windows shows "Windows protected your PC", click "More info" and then "Run anyway". If pinning from the app does not work (on Windows 10 or an older build of Windows 11), right-click `TaskBarLauncher.exe` and choose "Pin to taskbar".
 
-To update, right-click an empty part of the window, choose "Quit TaskBarLauncher", and copy the new folder over the old one. Your apps are kept in `%LOCALAPPDATA%\Keyaki Software\TaskBarLauncher`. To uninstall, unpin and quit the app, then delete the folder, the data folder, and `TaskBarLauncher` in `%APPDATA%\Microsoft\Windows\Start Menu\Programs` if it is there.
+To update the portable version, right-click an empty part of the window, choose "Quit TaskBarLauncher", and copy the new folder over the old one. Your apps are kept in `%LOCALAPPDATA%\Keyaki Software\TaskBarLauncher`. To uninstall, unpin and quit the app, then delete the folder, the data folder, and `TaskBarLauncher` in `%APPDATA%\Microsoft\Windows\Start Menu\Programs` if it is there.
 
 ### How to use
 
